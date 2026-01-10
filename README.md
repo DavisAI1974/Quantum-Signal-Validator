@@ -101,4 +101,4 @@ $299/month - Includes API access and support.
 
 ## Support
 
-Contact: support@davisai.ai
+Contact: davisgreg714@gmail.com
